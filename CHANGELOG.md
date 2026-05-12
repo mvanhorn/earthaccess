@@ -26,6 +26,14 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
   ([#1296](https://github.com/earthaccess-dev/earthaccess/pull/1296))
   ([@mfisher87](https://github.com/mfisher87))
 
+### Fixed
+
+- `DataServices` now honors `auth.system.cmr_base_url`, so `search_services()`
+  hits the UAT CMR endpoint after `login(system=earthaccess.UAT)` instead of
+  falling back to PROD.
+  ([#1223](https://github.com/earthaccess-dev/earthaccess/issues/1223))
+  ([@mvanhorn](https://github.com/mvanhorn))
+
 ## [v0.17.0] - 2026-04-02
 
 ### Changed
